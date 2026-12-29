@@ -686,7 +686,7 @@ def generate_interview_questions(predicted_field, difficulty_level, num_question
         
         response = client.chat.completions.create(
             messages=[{"role": "user", "content": prompt}],
-            model="llama3-8b-8192",
+            model="openai/gpt-oss-20b",
             temperature=0.7,
             max_tokens=3000
         )
@@ -930,7 +930,7 @@ def evaluate_answer_with_groq(question, user_answer, expected_answer):
         
         response = client.chat.completions.create(
             messages=[{"role": "user", "content": prompt}],
-            model="llama3-8b-8192",
+            model="openai/gpt-oss-20b",
             temperature=0.3,
             max_tokens=500
         )
